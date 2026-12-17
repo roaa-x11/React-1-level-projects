@@ -1,16 +1,43 @@
-# React + Vite
+# 🎧 Headphones Demo Store (LeadGen Inspired)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A demo project I built to put everything I learned into practice: **HTML, CSS, Bootstrap, JavaScript and React**.
+Instead of only watching tutorials, I built a headphones-themed website from scratch.
 
-Currently, two official plugins are available:
+> ⚠️ **This is not a real store.** Products, prices and the ordering process are all fake,
+> and no payments are taken. The goal was hands-on practice.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 **Live demo:** https://lnkd.in/drX29Es7
 
-## React Compiler
+## Features
+- One-page landing site with a hero slider, image carousel, customer testimonials and a newsletter section
+- Product flow with add to cart, quantity changes and item removal
+- Demo checkout page with form validation
+- Responsive design for mobile, tablet and desktop
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies
+- **React**: component structure, `useState`, rendering lists with `map()`
+- **React Router**: navigation between pages
+- **Context API**: sharing cart state across the whole app
+- **localStorage**: keeping the cart after a page refresh
+- **Bootstrap / React-Bootstrap**: grid system, Navbar, Carousel and ready-made classes
+- **CSS and JavaScript**: hover effects, filtering and total price calculation
+- **Vite** and **Oxlint**: build tool and code linting
 
-## Expanding the Oxlint configuration
+## Getting Started
+npm install
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Available Scripts
+- `npm run dev`: start the development server
+- `npm run build`: create a production build
+- `npm run preview`: preview the production build
+- `npm run lint`: check the code with Oxlint
+
+## What I Learned
+Splitting each section into small components and separating data from presentation
+makes the code much clearer and easier to read. Debugging import paths, state flow
+and responsive issues taught me the most.
+
+## Credits
+The design is inspired by the **LeadGen** template by **ThemeZaa**.
+The React implementation was done by me.
