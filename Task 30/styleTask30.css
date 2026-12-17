@@ -1,0 +1,14 @@
+.section-login {
+  display: block;
+  justify-content: center;
+  width: 50%;
+  text-align: center;
+  border: 3px dotted green;
+  background-color: rgb(170, 225, 170);
+  border-radius: 30px;
+  margin: 0 auto;
+}
+.section-login h1,p{
+
+    padding-top: 10px;
+}

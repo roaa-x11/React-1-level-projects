@@ -1,0 +1,285 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: #1a1c20;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji";
+  font-weight: 400;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.container {
+  text-align: center;
+}
+
+.top-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 70px;
+}
+
+.avatar-container,
+.top-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.avatar-container img {
+  display: flex;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.avatar-container p {
+  display: flex;
+  font-size: 22px;
+  color: #fffff5;
+  font-weight: bold;
+  padding-left: 20px;
+}
+
+.links-container a {
+  text-decoration: none;
+  font-size: 18px;
+  padding: 10px;
+}
+
+.link-top-container {
+  color: #919297;
+}
+
+.link-top-container:hover {
+  color: #fffff5;
+}
+
+.button-top-container {
+  background-color: #fbfbe5;
+  color: #1a1c20;
+  border-radius: 30px;
+  margin: 6px;
+  padding: 10px 20px;
+}
+
+.button-top-container i {
+  transition: transform 0.3s ease;
+  padding-left: 5px;
+}
+.button-top-container:hover i {
+  transform: translateX(2.2px);
+}
+
+.text {
+  padding-top: 50px;
+  color: #919297;
+}
+
+.title {
+  color: #fffff5;
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+  width: 50%;
+  margin: 0 auto;
+}
+
+.cards-container {
+  display: block;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 80px;
+}
+
+.cards img {
+  width: 1000px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.links {
+  display: flex;
+  justify-content: end;
+  gap: 25px;
+  width: 80%;
+  margin: 20px auto 0;
+}
+
+.links a {
+  color: #919297;
+  font-size: 18px;
+  text-decoration: underline;
+}
+
+.links a:hover {
+  color: #fffff5;
+}
+
+.about-project {
+  color: #fffff5;
+  text-align: left;
+  width: 50%;
+  margin: 0 auto;
+  padding-bottom: 36px;
+}
+#space {
+  padding-top: 40px;
+}
+
+.title-one {
+  color: #fffff5;
+  font-size: 27px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.text-one {
+  color: #919297;
+  text-align: left;
+  font-size: 18px;
+  margin-top: 10px;
+  width: 77%;
+  line-height: 2;
+}
+
+.quote {
+  color: #919297;
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 40px 0;
+  padding-left: 25px;
+  border-left: 1px solid #919297;
+}
+
+.button-project {
+  text-decoration: none;
+  color: #919297;
+  margin-bottom: 60px;
+  border: 1px solid;
+  border-radius: 30px;
+  padding: 7px 20px;
+}
+
+.button-project:hover {
+  color: #fffff5;
+}
+
+.button-project i {
+  padding-left: 5px;
+}
+
+.image {
+  width: 1000px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 25px;
+  margin-top: 40px;
+}
+
+.unique {
+  text-decoration: underline;
+}
+
+.unique:hover {
+  text-decoration: underline;
+  color: #fffff5;
+  cursor: pointer;
+}
+
+.contact-section {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  width: 100%;
+  box-sizing: border-box;
+  padding-top: 120px;
+  padding-right: 10%;
+  padding-bottom: 170px;
+  padding-left: 10%;
+  color: #fffff5;
+  background-color: #27282a;
+}
+
+.author-image {
+  flex: 1;
+}
+
+.author-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.about-author {
+  flex: 1;
+  text-align: left;
+}
+
+.author-text {
+  font-size: 30px;
+  font-weight: 300;
+  line-height: 1.35;
+  text-align: left;
+  margin: 0 0 50px;
+}
+
+.contact-links {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  justify-content: start;
+  column-gap: 60px;
+  row-gap: 20px;
+  font-size: 24px;
+}
+
+.contact-links a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fffff5;
+  text-decoration: none;
+}
+
+.contact-links i:hover {
+  transform: translateX(3px);
+}
+
+.contact-links i {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+  padding-left: 5px;
+}
+
+footer {
+  background-color: #1a1c20;
+  color: #919297;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji";
+  font-size: 10px;
+  text-align: center;
+  padding-top: 30px;
+  height: 60px;
+  width: 100%;
+}

@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #ececd5;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  background-color: #183d32;
+  color: #ececd5;
+  margin: 24px auto;
+  height: 90px;
+  width: 60%;
+  border-radius: 30px;
+}
+
+.header h1 {
+  text-align: center;
+  padding-top: 15px;
+  margin: 0;
+}
+
+.header p {
+  text-align: center;
+  margin-top: 5px;
+}
+
+.main-content {
+  text-align: left;
+  margin: 30px auto;
+  max-width: 900px;
+  color: #183d32;
+  padding: 0 15px;
+}
+
+.section {
+  background-color: #fffdf0;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(24, 61, 50, 0.12);
+  min-height: 100px;
+}
+
+.section h2 {
+  margin: 0;
+  color: #183d32;
+}
+
+.image-avatar {
+  height: 90px;
+  width: 90px;
+  border-radius: 50%;
+}
+
+.user-info {
+  display: flex;
+  margin: 9px;
+}
+
+.about-user {
+  padding-top: 5px;
+  padding-left: 18px;
+  line-height: 1.8;
+}
+
+.advanced-card {
+  width: 280px;
+  background-color: #fffdf0;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(24, 61, 50, 0.15);
+  margin-top: 20px;
+}
+
+.advanced-card-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.advanced-card-content {
+  padding: 20px;
+  color: #183d32;
+}
+
+.advanced-card-content h3 {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+.advanced-card-content p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.advanced-card-missing {
+  height: 220px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e3e3cc;
+  color: #183d32;
+}
+
+.login-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.login-form input {
+  padding: 8px 12px;
+  border: 1px solid #183d32;
+  border-radius: 10px;
+}
+
+.login-form button {
+  padding: 11px 30px;
+  background-color: #183d32;
+  color: #ececd5;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+}

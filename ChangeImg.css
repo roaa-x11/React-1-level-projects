@@ -1,0 +1,92 @@
+body{
+
+margin: 0;
+background: #f5f7fa;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+
+.profilePiccontainer{
+
+text-align: center;
+background-color: #ffffff;
+padding: 30px 40px;
+border-radius: 20px;
+box-shadow: 0 12px rgba(0,0,0,0.1);
+transition: all 0.3s ease;
+}
+
+
+.profilePiccontainer:hover{
+transform: scale(1.02);
+
+}
+
+.image{
+
+    width: 250px;
+    height: 250px;
+border-radius: 50%;
+object-fit: cover;
+border: 5px solid #00bcd4;
+cursor: pointer;
+transition: all 0.3s ease;
+
+}
+
+.image:hover{
+
+
+border-color: #00bcd4;
+transform: scale(1.05);
+
+
+}
+
+button{
+    margin: 10px 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 500;
+     border: none;
+     border-radius: 30px;
+     cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+
+.primaryBtn{
+    background-color: #007bff;
+    color: white;
+}
+
+
+.primaryBtn:hover{
+    background-color: #0056b3;
+}
+
+
+.secondaryBtn{
+    background-color: #6c757b;
+    color: white;
+}
+
+
+.secondaryBtn:hover{
+    background-color: #5a6268;
+   
+}
+
+.tertiaryBtn{
+    background-color: #28a745;
+    color: white;
+}
+
+
+.tertiaryBtn:hover{
+    background-color: #218838;
+   
+}

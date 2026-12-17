@@ -1,0 +1,22 @@
+.quoteContainer {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.quoteBtn,
+.authorBtn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.quoteBtn {
+  background-color: teal;
+}
+.authorBtn {
+  background-color: darkorange;
+}
